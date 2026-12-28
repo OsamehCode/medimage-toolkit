@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medimage-toolkit"
+version = "0.1.0"
+description = "Generic pure-Python medical-image preprocessing and mask-evaluation utilities (research/education only)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+    { name = "Osameh Zabihizadeh" },
+]
+keywords = [
+    "medical-imaging",
+    "image-preprocessing",
+    "normalization",
+    "segmentation-metrics",
+    "dice",
+    "pure-python",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+# Zero runtime dependencies by design: standard library only.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/OsamehCode/medimage-toolkit"
+Repository = "https://github.com/OsamehCode/medimage-toolkit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
